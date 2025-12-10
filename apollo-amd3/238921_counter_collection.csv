@@ -1,0 +1,3 @@
+"Correlation_Id","Dispatch_Id","Agent_Id","Queue_Id","Process_Id","Thread_Id","Grid_Size","Kernel_Id","Kernel_Name","Workgroup_Size","LDS_Block_Size","Scratch_Size","VGPR_Count","Accum_VGPR_Count","SGPR_Count","Counter_Name","Counter_Value","Start_Timestamp","End_Timestamp"
+1,1,2,1,238921,238921,30720,2,"__amd_rocclr_fillBufferAligned",256,0,0,12,12,32,"SQ_WAVES",480.000000,656544277323389,656544277347389
+2,2,2,1,238921,238921,65536,17,"flash_attention_kernel_opt(float const*, float const*, float const*, float*, int, int, float)",32,0,416,64,64,112,"SQ_WAVES",2048.000000,656544278795882,656545810366771
